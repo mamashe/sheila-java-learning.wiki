@@ -24,20 +24,9 @@ API (Interface) for all classes
 
 7. public interface Simulation{
 
-//Calculate number of glasses of each type of juice
+   }
+8. public class Stock{
+   }
 
-        public int juiceBottles();
-
-//Buyers Preference
-
-        public String orange();
-
-        public String pineapple();
-
-        public String lemon();
-
-        public int buyers();
-
-        public int sellingAmount();
-
+9. public interface Juice{
    }
